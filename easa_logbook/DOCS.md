@@ -8,7 +8,9 @@ keep the same logbook through Firebase Firestore. Either side works offline; cha
 
 The logbook lives in this add-on's config folder (`/addon_configs/<id>_easa_logbook/`), so Home Assistant
 backups include it. On the first start the add-on copies `web-logbook.sql` and the HTTPS certificate from the
-old location `/share/easa_web_logbook/` (that copy is left untouched).
+old location `/share/easa_web_logbook/` (that copy is left untouched). Without an old certificate it creates
+a self-signed one for `homeassistant` and `homeassistant.local`, plus the addresses in **Extra certificate
+addresses** (put the Home Assistant LAN IP there if you open it by IP).
 
 ## Sync
 

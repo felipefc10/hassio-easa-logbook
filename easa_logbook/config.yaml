@@ -29,9 +29,11 @@ options:
   firebase_project_id: ""
   google_client_id: ""
   google_client_secret: ""
+  cert_hosts: ""
 schema:
   device_name: str
   firebase_api_key: str?
   firebase_project_id: str?
   google_client_id: str?
   google_client_secret: password?
+  cert_hosts: str?
