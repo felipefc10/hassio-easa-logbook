@@ -1,0 +1,37 @@
+name: EASA Web Logbook
+version: "5.0.2-sync1"
+slug: easa_logbook
+description: EASA pilot logbook (vsimakhin/web-logbook) that stays in step with the Android app through Firebase.
+url: https://github.com/felipefc10/web-logbook/tree/sync
+image: felipefc10/web-logbook-sync
+arch:
+  - aarch64
+init: false
+startup: application
+boot: auto
+stage: experimental
+ports:
+  4000/tcp: 4000
+ports_description:
+  4000/tcp: Web interface (HTTPS)
+webui: https://[HOST]:[PORT:4000]/
+watchdog: tcp://[HOST]:[PORT:4000]
+environment:
+  TZ: Europe/Lisbon
+map:
+  - type: addon_config
+    read_only: false
+  - type: share
+    read_only: true
+options:
+  device_name: Home Assistant
+  firebase_api_key: ""
+  firebase_project_id: ""
+  google_client_id: ""
+  google_client_secret: ""
+schema:
+  device_name: str
+  firebase_api_key: str?
+  firebase_project_id: str?
+  google_client_id: str?
+  google_client_secret: password?

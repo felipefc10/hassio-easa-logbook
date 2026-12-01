@@ -1,0 +1,18 @@
+configuration:
+  device_name:
+    name: Device name
+    description: How this logbook is named in conflicts on the phone.
+  firebase_api_key:
+    name: Firebase API key
+    description: The "api_key" of the Firebase project (the same one the Android app uses). Empty turns sync off.
+  firebase_project_id:
+    name: Firebase project ID
+    description: For example easa-logbook-cbd468.
+  google_client_id:
+    name: Google sign-in client ID
+    description: OAuth client of type "TVs and Limited Input devices", used to sign in from the Sync page with a code.
+  google_client_secret:
+    name: Google sign-in client secret
+    description: The secret of that OAuth client.
+network:
+  4000/tcp: Web interface (HTTPS)
