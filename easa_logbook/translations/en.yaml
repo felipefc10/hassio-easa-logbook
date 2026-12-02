@@ -10,7 +10,7 @@ configuration:
     description: The project ID shown in the Firebase console settings, for example my-logbook-1a2b3c.
   google_client_id:
     name: Google sign-in client ID
-    description: OAuth client of type "TVs and Limited Input devices", used to sign in from the Sync page with a code.
+    description: OAuth client of type "TVs and Limited Input devices", used to sign in from Settings with a code.
   google_client_secret:
     name: Google sign-in client secret
     description: The secret of that OAuth client.

@@ -16,10 +16,10 @@ addresses** (put the Home Assistant LAN IP there if you open it by IP).
 
 1. Fill in the Firebase options (API key and project ID from the Firebase project, and the Google client of
    type "TVs and Limited Input devices") and restart the add-on.
-2. Open the web interface, go to **Sync** and press **Sign in with Google**. Enter the code shown at the
+2. Open the web interface, go to **Settings** and press **Sign in with Google**. Enter the code shown at the
    Google address, with the same Google account as the phone.
 
 Edits made on two devices before they synced show as a conflict on both. The newer edit stays in the
-logbook; the Sync page shows both versions so you can keep the other one.
+logbook; the Cloud sync part of Settings shows both versions so you can keep the other one.
 
 Before its first sync the add-on saves a copy of the database next to it (`web-logbook.sql.pre-sync-*.sql`).
