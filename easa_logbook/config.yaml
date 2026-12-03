@@ -1,5 +1,5 @@
 name: EASA Web Logbook
-version: "5.0.2-sync7"
+version: "5.0.2-sync8"
 slug: easa_logbook
 description: EASA pilot logbook (vsimakhin/web-logbook) that stays in step with the Android app through Firebase.
 url: https://github.com/felipefc10/web-logbook/tree/sync
